@@ -1,0 +1,13 @@
+{
+  "goal": 5,
+  "penalty_goal": 6,
+  "penalty_missed": 4,
+  "shot_on_target": 3,
+  "card_red": 3,
+  "card_yellow": 1,
+  "attempt_saved": 3,
+  "attempt_blocked": 2,
+  "late_minute_bonus_after": 75,
+  "late_minute_bonus": 1,
+  "max_pages": 7
+}
